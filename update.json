@@ -1,12 +1,12 @@
 {
   "latest": {
-    "version": "0.7.2",
-    "date": "2026-11-18",
+    "version": "0.8.0",
+    "date": "2026-12-14",
     "url": "https://github.com/luylin5/Crystery-release/releases/",
     "download": "https://dl.luyulin.com/V{version}",
     "notes": {
-      "zh": "AI 助手可以通过 MCP 直接在开着的 Crystery 里写插件、安装并试运行；MCP 默认开启；所有插件的按钮都放在“插件”标签里，装好插件后自动切过去。",
-      "en": "AI assistants can write, install and try out plugins in the open Crystery over MCP; MCP is on by default; every plugin's buttons are in the Plugins tab, which opens once a plugin is installed."
+      "zh": "新增 Mac 版（Apple 芯片）；移动模式：和 Materials Studio 一样按住 Shift 用鼠标平移、转动选中的原子；堆积比较（RMSD_n）、多标签页、图库集合、网格线；新建晶体和新建分子分两步；孔道分析给出孔道条数和维度。",
+      "en": "A Mac version (Apple silicon); Move mode: Shift with the mouse moves and turns the atoms selected, as in Materials Studio; packing comparison (RMSD_n), tabs, gallery collections and gridlines; new crystals and molecules in two steps; pore analysis counts the channels and their dimensionality."
     }
   },
   "notices": [],
